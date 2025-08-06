@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/FSAD-S104/static/css/main.927590d2.css",
+    "main.js": "/FSAD-S104/static/js/main.76436310.js",
+    "static/js/453.bea66239.chunk.js": "/FSAD-S104/static/js/453.bea66239.chunk.js",
+    "static/media/dashboard-background.jpg": "/FSAD-S104/static/media/dashboard-background.b781b1380b7534001bcf.jpg",
+    "index.html": "/FSAD-S104/index.html",
+    "main.927590d2.css.map": "/FSAD-S104/static/css/main.927590d2.css.map",
+    "main.76436310.js.map": "/FSAD-S104/static/js/main.76436310.js.map",
+    "453.bea66239.chunk.js.map": "/FSAD-S104/static/js/453.bea66239.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.927590d2.css",
+    "static/js/main.76436310.js"
+  ]
+}
