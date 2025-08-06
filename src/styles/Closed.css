@@ -1,0 +1,11 @@
+/* src/styles/Closed.css */
+.closed-container {
+  background: #ffe0e0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.closed-details p {
+  font-size: 1rem;
+  color: #d32f2f;
+}

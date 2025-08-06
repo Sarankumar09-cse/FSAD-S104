@@ -1,0 +1,11 @@
+/* src/styles/Negotiation.css */
+.negotiation-container {
+  background: #fff3e0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.negotiation-details p {
+  font-size: 1rem;
+  color: #f57c00;
+}

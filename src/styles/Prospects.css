@@ -1,0 +1,51 @@
+/* src/styles/Prospects.css */
+.prospects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #92ba92;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  height: 100vh; /* Make it full screen */
+  max-width: 900px; /* Limit the width */
+  margin: 0 auto; /* Center horizontally */
+  text-align: center;
+}
+
+.prospects h2 {
+  font-size: 2rem;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.prospects p {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 10px 0;
+}
+
+.prospects-details {
+  font-size: 1.2rem;
+  color: #2e7d32;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .prospects {
+    padding: 20px;
+  }
+
+  .prospects h2 {
+    font-size: 1.8rem;
+  }
+
+  .prospects p {
+    font-size: 1rem;
+  }
+
+  .prospects-details {
+    font-size: 1rem;
+  }
+}
